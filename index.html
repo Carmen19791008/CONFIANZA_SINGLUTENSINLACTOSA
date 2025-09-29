@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Confianza • Sin Gluten y Sin Lactosa</title>
+  <meta name="description" content="Formación certificada y sello digital para restaurantes y cafeterías seguros para personas intolerantes al gluten y la lactosa.">
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .hero-bg { background-size: cover; background-position: center; }
+    .overlay-gradient { background: linear-gradient(180deg, rgba(6, 95, 70, 0.55), rgba(6, 95, 70, 0.25)); }
+    .card-shadow { box-shadow: 0 8px 30px rgba(2,6,23,0.08); }
+    .sello { background: linear-gradient(135deg,#10b981,#06b6d4); color: white; padding: 8px 12px; border-radius: 999px; font-weight: 700; font-size: 0.9rem; }
+  </style>
+</head>
+<body class="antialiased bg-gray-50 text-gray-800">
+
+  <!-- NAV -->
+  <header class="bg-white sticky top-0 z-50 border-b">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 bg-gradient-to-br from-green-600 to-teal-400 rounded-lg flex items-center justify-center text-white font-bold">CF</div>
+        <div>
+          <a href="#" class="text-lg font-extrabold leading-none">Confianza</a>
+          <div class="text-xs text-gray-500">Sin Gluten y Sin Lactosa</div>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#como-funciona" class="hover:text-green-600">Cómo funciona</a>
+        <a href="#beneficios" class="hover:text-green-600">Beneficios</a>
+        <a href="#certificacion" class="hover:text-green-600">Certificación</a>
+        <a href="#testimonios" class="hover:text-green-600">Testimonios</a>
+        <a href="#contacto" class="px-4 py-2 rounded-md bg-green-600 text-white font-semibold shadow">Contacto</a>
+      </nav>
+      <div class="md:hidden">
+        <button id="btnMenu" class="p-2 rounded-md hover:bg-gray-100" aria-label="Abrir menú">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileNav" class="md:hidden hidden border-t">
+      <div class="px-6 py-4 flex flex-col gap-3">
+        <a href="#como-funciona" class="text-sm">Cómo funciona</a>
+        <a href="#beneficios" class="text-sm">Beneficios</a>
+        <a href="#certificacion" class="text-sm">Certificación</a>
+        <a href="#testimonios" class="text-sm">Testimonios</a>
+        <a href="#contacto" class="text-sm font-semibold px-4 py-2 rounded-md bg-green-600 text-white inline-block text-center">Contacto</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="relative hero-bg h-[72vh] md:h-[80vh] flex items-center" 
+           style="background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80');">
+    <div class="absolute inset-0 overlay-gradient"></div>
+    <div class="max-w-7xl mx-auto relative px-6 z-10 flex items-center h-full">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center w-full">
+        <div class="text-white">
+          <div class="sello inline-block mb-4">Sello piloto • Confianza</div>
+          <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight drop-shadow-lg">Comer fuera sin miedo. <span class="text-green-200">Confianza real</span></h1>
+          <p class="mt-4 text-lg sm:text-xl text-white/90 max-w-xl">Formación certificada para restaurantes y un sello digital verificado que garantiza menús y prácticas seguras para personas intolerantes al gluten y la lactosa.</p>
+          <div class="mt-6 flex flex-col sm:flex-row gap-3">
+            <a href="#certificacion" class="px-6 py-3 bg-white text-green-700 font-semibold rounded-md shadow hover:scale-[1.01] transition">Ver sello y requisitos</a>
+            <a href="#contacto" class="px-6 py-3 border border-white text-white rounded-md hover:bg-white/10">Apúntate al piloto</a>
+          </div>
+        </div>
+        <div class="hidden md:block">
+          <div class="bg-white rounded-2xl overflow-hidden card-shadow">
+            <img src="https://images.unsplash.com/photo-1506368249639-73a05d6f6488?auto=format&fit=crop&w=1200&q=80" alt="Cocina profesional" class="w-full h-80 object-cover">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 1: Cómo funciona -->
+  <section id="como-funciona" class="py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center">Cómo funciona</h2>
+      <p class="mt-2 text-center text-gray-600 max-w-2xl mx-auto">Un proceso claro y práctico para generar confianza en restaurantes y clientes.</p>
+      <div class="mt-10 grid md:grid-cols-4 gap-8 text-center">
+        <div class="p-6 bg-white rounded-xl card-shadow">
+          <div class="text-green-600 text-2xl font-bold">1</div>
+          <h3 class="mt-2 font-semibold">Formación</h3>
+          <p class="text-sm text-gray-600">Cursos breves para todo el equipo de cocina y sala.</p>
+        </div>
+        <div class="p-6 bg-white rounded-xl card-shadow">
+          <div class="text-green-600 text-2xl font-bold">2</div>
+          <h3 class="mt-2 font-semibold">Auditoría</h3>
+          <p class="text-sm text-gray-600">Checklist digital y evidencias verificadas.</p>
+        </div>
+        <div class="p-6 bg-white rounded-xl card-shadow">
+          <div class="text-green-600 text-2xl font-bold">3</div>
+          <h3 class="mt-2 font-semibold">Sello digital</h3>
+          <p class="text-sm text-gray-600">Distintivo visible en web, Google Maps y directorios.</p>
+        </div>
+        <div class="p-6 bg-white rounded-xl card-shadow">
+          <div class="text-green-600 text-2xl font-bold">4</div>
+          <h3 class="mt-2 font-semibold">Feedback</h3>
+          <p class="text-sm text-gray-600">Opiniones verificadas y renovación anual.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 2: Beneficios -->
+  <section id="beneficios" class="py-16 bg-gradient-to-b from-white to-gray-50">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold">Beneficios para todos</h2>
+      <p class="mt-2 text-gray-600">Clientes con confianza, restaurantes con más negocio, ciudades más inclusivas.</p>
+      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white p-6 rounded-xl card-shadow"><h4 class="font-semibold">Clientes</h4><p class="mt-2 text-sm text-gray-600">Seguridad y tranquilidad al elegir dónde comer.</p></div>
+        <div class="bg-white p-6 rounded-xl card-shadow"><h4 class="font-semibold">Restaurantes</h4><p class="mt-2 text-sm text-gray-600">Más clientes fieles y ventaja competitiva.</p></div>
+        <div class="bg-white p-6 rounded-xl card-shadow"><h4 class="font-semibold">Asociaciones</h4><p class="mt-2 text-sm text-gray-600">Herramienta para apoyar y verificar buenas prácticas.</p></div>
+        <div class="bg-white p-6 rounded-xl card-shadow"><h4 class="font-semibold">Turismo</h4><p class="mt-2 text-sm text-gray-600">Destinos más atractivos para visitantes internacionales.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 3: Certificación -->
+  <section id="certificacion" class="py-16">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-3xl font-bold">Sello "Confianza"</h2>
+        <p class="mt-3 text-gray-600">Certifica que el local ha superado la formación y auditoría, garantizando seguridad a clientes intolerantes.</p>
+        <ul class="mt-6 list-disc list-inside text-gray-600 space-y-2">
+          <li>Menú con alérgenos claramente identificado.</li>
+          <li>Protocolos para prevenir contaminación cruzada.</li>
+          <li>Personal formado con renovación anual.</li>
+        </ul>
+        <div class="mt-6 flex gap-3">
+          <a href="#contacto" class="px-4 py-2 bg-green-600 text-white rounded-md">Solicitar certificación</a>
+          <a href="#como-funciona" class="px-4 py-2 border rounded-md">Ver proceso</a>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1200&q=80" alt="Plato certificado" class="rounded-2xl card-shadow">
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 4: Testimonios -->
+  <section id="testimonios" class="py-16 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold">Historias reales</h2>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <blockquote class="bg-white p-6 rounded-xl card-shadow">"Por fin puedo salir a cenar sin miedo. El sello marca la diferencia." — Marta, 32</blockquote>
+        <blockquote class="bg-white p-6 rounded-xl card-shadow">"La formación fue práctica y útil, ahora tenemos más clientes satisfechos." — Javier, chef</blockquote>
+        <blockquote class="bg-white p-6 rounded-xl card-shadow">"Como turista, ver el sello me dio confianza para reservar." — Sophie, viajera</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="py-16">
+    <div class="max-w-4xl mx-auto px-6 bg-white rounded-2xl p-8 card-shadow">
+      <h2 class="text-2xl font-bold mb-4">Contacto</h2>
+      <form onsubmit="return handleContact(event)" class="grid gap-4">
+        <input type="text" id="name" placeholder="Tu nombre" required class="p-3 border rounded-md">
+        <input type="email" id="email" placeholder="tu@ejemplo.com" required class="p-3 border rounded-md">
+        <textarea id="message" rows="4" placeholder="Tu mensaje..." required class="p-3 border rounded-md"></textarea>
+        <button type="submit" class="px-4 py-3 bg-green-600 text-white rounded-md font-semibold">Enviar mensaje</button>
+      </form>
+      <p class="text-sm text-gray-500 mt-4">O escribe a: <a href="mailto:confianza@singlutenysinlactosa.com" class="text-green-600">confianza@singlutenysinlactosa.com</a></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-white border-t py-6 text-center text-sm text-gray-600">
+    © Confianza Sin Gluten y Sin Lactosa — Todos los derechos reservados.
+  </footer>
+
+  <script>
+    document.getElementById('btnMenu').addEventListener('click',()=>{document.getElementById('mobileNav').classList.toggle('hidden')});
+    function handleContact(e){e.preventDefault();const n=document.getElementById('name').value,t=document.getElementById('email').value,m=document.getElementById('message').value;window.location.href=`mailto:confianza@singlutenysinlactosa.com?subject=Contacto Landing&body=Nombre:%20${n}%0AEmail:%20${t}%0A%0AMensaje:%0A${m}`;}
+  </script>
+</body>
+</html>
